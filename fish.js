@@ -83,7 +83,7 @@ void main() {
 .dp-fish, .dp-turret { position: fixed; pointer-events: none; z-index: 40; }
 .dp-fish { inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .8s; z-index: 41; }
 .dp-turret { bottom: 0; background: bottom / 100% 100% no-repeat; }
-.dp-left { aspect-ratio: 459 / 799; height: min(74vh, 44rem); background-image: url("${K}castle-turret.webp"); }
+.dp-left { aspect-ratio: 842 / 1365; height: min(74vh, 44rem); background-image: url("${K}castle.webp"); }
 .dp-right { aspect-ratio: 329 / 1669; height: min(94vh, 68rem); background-image: url("${K}tall-turret.webp"); }
 .dp-pause { position: fixed; z-index: 42; left: .75rem; bottom: .75rem; min-height: 2.75rem; padding: .3rem .9rem;
   font: inherit; font-size: .85rem; color: #1f262b; background: #f2f1ed; border: 1px solid #1f262b; cursor: pointer; }
