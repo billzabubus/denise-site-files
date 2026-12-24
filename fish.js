@@ -212,7 +212,7 @@ void main() {
   <div class="dp-band">
     <div>
       <h2>See the work in person</h2>
-      <p>Photographs flatten the gears and rivets, so come and look closely. Denise shares the studio and isn&rsquo;t there every day. If you would like to meet her, please <a href="/contact">get in touch</a> first.</p>
+      <p>Photographs flatten the gears and rivets, so come and look closely. If you are making a special trip to meet Denise, please <a href="/contact">get in touch</a> first.</p>
     </div>
     <dl>
       <div><dt>Studio 34B, Spanish Village Art Center</dt><dd>Balboa Park, San Diego</dd></div>
@@ -222,7 +222,7 @@ void main() {
   </div>
   <div class="dp-before">
     <h2>Find Studio 34B</h2>
-    <p>Denise&rsquo;s wall is in Studio 34B at Spanish Village Art Center, on the painted patio in Balboa Park. Look for the jellyfish on the easel by the door.</p>
+    <p>Denise&rsquo;s work is permanently on show and for sale in Studio 34B at Spanish Village Art Center, on the painted patio in Balboa Park. She is normally in the gallery a couple of days a week, so pop along to say hello! Look for the jellyfish on the easel by the door.</p>
     <p>1770 Village Place, San Diego, CA 92101</p>
     <div class="dp-buttons"><a class="dp-button" href="https://www.google.com/maps/search/?api=1&amp;query=Spanish%20Village%20Art%20Center%2C%201770%20Village%20Place%2C%20San%20Diego%2C%20CA%2092101" target="_blank" rel="noopener">Open in Google Maps</a></div>
     <div class="dp-two">
